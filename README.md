@@ -8,9 +8,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Node.js-v16.11+-green?style=for-the-badge&logo=node.js" alt="Node.js">
-  <img src="https://img.shields.io/badge/SQLite-3.x-blue?style=for-the-badge&logo=sqlite" alt="SQLite">
   <img src="https://img.shields.io/badge/Discord.js-v14-5865F2?style=for-the-badge&logo=discord" alt="Discord.js">
-  <img src="https://img.shields.io/badge/Language-Arabic/English-orange?style=for-the-badge" alt="Language">
 </p>
 
 ---
