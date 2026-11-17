@@ -24,7 +24,7 @@
 ### 📥 Installation
 ```bash
 # Clone the repository
-git clone https://github.com/AgentcYper/CyperAgent-Dm-Cleaner.git
+git clone https://github.com/i2tt/CyperAgent-Dm-Cleaner.git
 
 # Enter the directory
 cd CyperAgent-Dm-Cleaner-main
